@@ -1,1 +1,0 @@
-flag:nctf{you_are_s0_g00d_hacker}
