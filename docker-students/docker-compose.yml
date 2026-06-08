@@ -1,0 +1,57 @@
+services:
+  web_105:
+    image: say-105
+    container_name: say_105
+    ports:
+      - "20105:80"
+    restart: unless-stopped
+    hostname: say105
+  web_123:
+    image: say-123
+    container_name: say_123
+    ports:
+      - "20123:80"
+    restart: unless-stopped
+    hostname: say123
+  web_213:
+    image: say-213
+    container_name: say_213
+    ports:
+      - "20213:80"
+    restart: unless-stopped
+    hostname: say213
+  web_214:
+    image: say-214
+    container_name: say_214
+    ports:
+      - "20214:80"
+    restart: unless-stopped
+    hostname: say214
+  web_215:
+    image: say-215
+    container_name: say_215
+    ports:
+      - "20215:80"
+    restart: unless-stopped
+    hostname: say215
+  web_216:
+    image: say-216
+    container_name: say_216
+    ports:
+      - "20216:80"
+    restart: unless-stopped
+    hostname: say216
+  web_225:
+    image: say-225
+    container_name: say_225
+    ports:
+      - "20225:80"
+    restart: unless-stopped
+    hostname: say225
+  web_229:
+    image: say-229
+    container_name: say_229
+    ports:
+      - "20229:80"
+    restart: unless-stopped
+    hostname: say229

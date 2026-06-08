@@ -1,0 +1,7 @@
+/targets/
+*.doc
+*.docx
+*.pdf
+__pycache__/
+*.pyc
+.env
